@@ -1,0 +1,22 @@
+experiment:
+  name: credit_scoring
+  run_name: 01-baseline-sgd-32-16.yaml
+model:  
+  hidden_layers: [32,16]
+  dropout_rate: 0.0
+  use_batch_norm: false
+  activation_fn: "ReLU"
+
+training:
+  seed: 42
+  epochs: 255
+  batch_size: 32
+  optimizer: sgd
+  learning_rate: 0.01
+  weight_decay: 0.0
+  log_every_epochs: 25
+evaluation:
+  threshold: 0.5
+  thresholds_to_compare: [0.50,0.60,0.65,0.70,0.75,0.80]
+
+

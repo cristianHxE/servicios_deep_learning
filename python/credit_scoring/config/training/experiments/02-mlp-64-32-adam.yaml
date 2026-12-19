@@ -1,0 +1,25 @@
+experiment:
+  name: credit_scoring
+  run_name: 02-mlp-64-32-adam
+
+model:
+  hidden_layers: [64, 32]
+  dropout_rate: 0.2
+  use_batch_norm: false
+  activation_fn: ReLU
+
+training:
+  seed: 42
+  epochs: 100
+  batch_size: 32
+  optimizer: Adam
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  log_every_epochs: 10
+  early_stopping_patience: 20
+  early_stopping_delta: 0.0001
+
+
+evaluation:
+  threshold: 0.50
+  thresholds_to_compare: [0.50, 0.60, 0.65, 0.70, 0.75, 0.80]

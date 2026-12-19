@@ -1,0 +1,22 @@
+# Entornos virtuales y cachés de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# MLflow local y bases de datos
+.mlflow/
+mlruns/
+mlartifacts/
+*.db
+
+# Artefactos pesados y reportes locales (se gestionarán con DVC / MLflow)
+python/credit_scoring/models/
+python/credit_scoring/reports/
+datasets/
+
+# Variables de entorno locales
+.env
