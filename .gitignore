@@ -16,7 +16,7 @@ mlartifacts/
 # Artefactos pesados y reportes locales (se gestionarán con DVC / MLflow)
 python/credit_scoring/models/
 python/credit_scoring/reports/
-datasets/
+datasets/german_credit_data/
 
 # Variables de entorno locales
 .env
